@@ -1,8 +1,0 @@
-{
-  "deploy": {
-    "startCommand": "node index.js",
-    "variables": {
-      "PORT": "3000"
-    }
-  }
-}
