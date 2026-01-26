@@ -1,5 +1,0 @@
-[start]
-cmd = "node index.js"
-
-[variables]
-PORT = "3000"
